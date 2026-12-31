@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:54:46+00:00",
+  "generatedAt": "2026-12-31T17:22:09+00:00",
   "summary": {
     "nodes": 20,
     "screenshotSlots": 80,
@@ -10,7 +10,8 @@
     "unresolved": 0
   },
   "marketErrors": [
-    "A股代码表：ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "A股代码表：ReadTimeout: HTTPSConnectionPool(host='82.push2delay.eastmoney.com', port=443): Read timed out. (read timeout=20)",
+    "A/H 股估值快照：ReadTimeout: HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=20)",
     "行情代码表未返回 75 家公司，已沿用上次成功代码。"
   ],
   "fetchErrors": [],
